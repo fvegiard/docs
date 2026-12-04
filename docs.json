@@ -446,7 +446,8 @@
                 "pages": [
                   "enterprise/docker-compose/architecture",
                   "enterprise/docker-compose/https",
-                  "enterprise/docker-compose/ngrok"
+                  "enterprise/docker-compose/ngrok",
+                  "enterprise/docker-compose/podman"
                 ]
               },
               {
@@ -505,6 +506,7 @@
                 "pages": [
                   "enterprise/auth-v2/overview",
                   "enterprise/auth-v2/configure-providers",
+                  "enterprise/auth-v2/group-mapping",
                   "enterprise/auth-v2/migrate-from-v1"
                 ]
               },
@@ -627,6 +629,7 @@
                 "group": "Release Notes",
                 "icon": "rocket",
                 "pages": [
+                  "enterprise/release-notes/0.127.0",
                   "enterprise/release-notes/0.121.0",
                   "enterprise/release-notes/0.110.0",
                   "enterprise/release-notes/0.105.0",
